@@ -1,8 +1,16 @@
-# Navneet Pant
+<img src="assets/banner.png" width="100%" alt="Navneet Pant, painted over an aipan pattern">
 
-I'm a third-year B.Tech Computer Science student at UPES, Dehradun. I build backend, cloud and applied AI projects, mostly in Python and TypeScript. Lately that means search and retrieval systems that run on local models, and tools that analyse infrastructure code.
+I'm a third-year B.Tech Computer Science student at UPES, Dehradun. I build backend, cloud and applied AI projects, mostly in Python and TypeScript. Lately that means search and retrieval systems that run on local models.
 
-[Portfolio](https://www.navanshh.in) · [LinkedIn](https://www.linkedin.com/in/navneet-pant14) · [LeetCode](https://leetcode.com/u/Navansh14/) · [Email](mailto:navneetpant007@gmail.com)
+<p>
+  <a href="https://www.navanshh.in"><img src="assets/portfolio.svg" width="28" height="28" alt="Portfolio" title="Portfolio"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/navneet-pant14"><img src="assets/linkedin.svg" width="28" height="28" alt="LinkedIn" title="LinkedIn"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/Navansh14/"><img src="assets/leetcode.svg" width="28" height="28" alt="LeetCode" title="LeetCode"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:navneetpant007@gmail.com"><img src="assets/gmail.svg" width="28" height="28" alt="Email" title="Email"></a>
+</p>
 
 ## Selected work
 
@@ -11,9 +19,6 @@ I'm a third-year B.Tech Computer Science student at UPES, Dehradun. I build back
 
 **[Wrap4Research](https://github.com/Navneet14-cmd/Wrap4Research)**: ask questions across a folder of research papers and get answers with page-level citations. It combines vector search, keyword search and a knowledge graph, and runs offline.<br>
 `Python` `GraphRAG` `ChromaDB` `FastAPI` `Streamlit` `Ollama`
-
-**[Lock-In Index](https://github.com/Navneet14-cmd/Research-Methodology-)**: a static analyser that scores how tightly Terraform code is tied to one cloud provider. Two co-authors and I used it to study 677 real configurations and wrote a paper on the results.<br>
-`Python` `Terraform` `AWS` `Azure` `GCP`
 
 **[Evidentia](https://github.com/Navneet14-cmd/Evidentia)**: a digital forensics tool that recovers deleted files, erases data securely and records every action in a tamper-evident log. Built with two teammates.<br>
 `Python` `PySide6` `The Sleuth Kit`
