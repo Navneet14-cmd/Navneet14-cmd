@@ -9,7 +9,7 @@ I'm a third-year B.Tech Computer Science student at UPES, Dehradun. I build back
   &nbsp;&nbsp;&nbsp;
   <a href="https://leetcode.com/u/Navansh14/"><img src="assets/leetcode.svg" width="28" height="28" alt="LeetCode" title="LeetCode"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:navneetpant007@gmail.com"><img src="assets/gmail.svg" width="28" height="28" alt="Email" title="Email"></a>
+  <a href="mailto:navneetpantdev@gmail.com"><img src="assets/gmail.svg" width="28" height="28" alt="Email" title="Email"></a>
 </p>
 
 ## Selected work
